@@ -1,5 +1,3 @@
-# How to Flash a UF2 Firmware file to your module
-
 The following instructions are to help with the installation of a new firmware onto your device.
 
 ## UF2 Files

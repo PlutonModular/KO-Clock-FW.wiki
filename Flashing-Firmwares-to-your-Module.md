@@ -1,7 +1,13 @@
 # How to Flash a UF2 Firmware file to your module
-### ***:warning: IMPORTANT: Be careful not to plug in any eurorack-level signals while the module isn't powered by the rack! :warning:***
 
-The following instructions are to help with the installation of a new firmware onto your device. The KO Clock, as all AORTA-using modules, accept firmwares in the UF2 Format. [Click Here](https://makecode.com/blog/one-chip-to-flash-them-all) for more information about how UF2 flashing works.
+The following instructions are to help with the installation of a new firmware onto your device.
+
+## UF2 Files
+The KO Clock, same as all RP2040-using modules, accept firmwares in the [UF2 Format](https://makecode.com/blog/one-chip-to-flash-them-all). In short, it's a very convenient method of firmware flashing that's resilient, user-friendly, and doesn't require any external tools or hardware.
+
+
+## Installation Steps
+***:warning: IMPORTANT: Be careful not to plug in any eurorack-level signals while the module isn't powered by the rack! :warning:***
 
 - **Step one:** Download the firmware
   - Start by heading to the [Release Page](https://github.com/PlutonModular/KO-Clock-FW/releases) and downloading the most recent firmware version
